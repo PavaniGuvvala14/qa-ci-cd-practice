@@ -1,0 +1,24 @@
+<voyage xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xmlns="http://schemas.veson.com/2005/ImosOps" 
+        xmlns:imosMsg="http://schemas.veson.com/2005/ImosMsg" 
+        imosMsg:action="update">
+<lastModifiedDate>2024-02-03T13:42:11</lastModifiedDate>
+<vesselName>Anshun</vesselName>
+<voyageNo>98</voyageNo>
+<bunkerStems>
+<bunkerStem>
+<id>23340</id>
+<port>Singapore</port>
+</bunkerStem>
+</bunkerStems>
+<bunkerPlan>
+<ports>
+<port>
+<portName>Singapore</portName>
+<portSeq>950</portSeq>
+<etaGmt>2025-12-17T11:00:00</etaGmt>
+<etdGmt>2026-03-28T10:30:00</etdGmt>
+</port>
+</ports>
+</bunkerPlan>
+</voyage>
